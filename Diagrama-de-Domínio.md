@@ -1,1 +1,1 @@
-![](https://github.com/gishiki7/quinteto-fantastico-solutions/blob/main/wiki-images/Domain%20model%20.png?raw=true)
+![](https://github.com/gishiki7/modelagem-de-software/blob/main/wiki-images/Domain%20model%20.png?raw=true)
