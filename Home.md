@@ -1,0 +1,1 @@
+![](https://github.com/mathcent/quinteto-fantastico-solutions/blob/main/wiki-images/logo.jpeg)
