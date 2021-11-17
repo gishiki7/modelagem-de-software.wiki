@@ -1,1 +1,1 @@
-![](https://github.com/gishiki7/modelagem-de-software/blob/main/wiki-images/UseCase.jpg)
+![](https://github.com/gishiki7/modelagem-de-software/blob/main/wiki-images/UseCase.png)
