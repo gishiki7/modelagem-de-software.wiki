@@ -1,1 +1,1 @@
-![](https://github.com/gishiki7/modelagem-de-software/blob/main/wiki-images/Diagrama%20de%20Classes.jpg)
+![](https://github.com/gishiki7/modelagem-de-software/blob/main/wiki-images/ClassDiagram.png)
